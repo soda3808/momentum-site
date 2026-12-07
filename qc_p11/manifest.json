@@ -1,0 +1,61 @@
+{
+  "source": "FINRA consolidated equity short interest, public official file, pure OTC removed",
+  "mother_file": "finra_p11_is_2018_2023.csv",
+  "mother_sha256": "8b431cbd25f5b0c7b5006ec98c634cd0250bed8a0cbdbabd081963d4148baa94",
+  "columns": [
+    "entry_date",
+    "settlement_date",
+    "symbol",
+    "short_qty",
+    "adv"
+  ],
+  "entry_rule": "10th NYSE trading session after settlement; settlement session not counted",
+  "calendar": "XNYS, exchange_calendars 4.13.3; 2021-06-18 kept as an open session",
+  "sample_settlement_start": "2017-12-29",
+  "sample_settlement_end": "2023-11-30",
+  "settlement_count": 143,
+  "min_entry_date": "2018-01-16",
+  "max_entry_date": "2023-12-14",
+  "rows_on_or_after_2024_01_01": 0,
+  "total_data_rows": 1405745,
+  "aapl_2017_12_29_short_qty": 45746430,
+  "calendar_corrections_vs_prior_table": [
+    {
+      "settlement": "2021-06-15",
+      "entry_date": "2021-06-29",
+      "prior_entry_date": "2021-06-30"
+    }
+  ],
+  "files": {
+    "p11_2018.csv": {
+      "data_rows": 201604,
+      "sha256": "c5a217bfb9a08cd864970173120e99f072534b0e33b2decbbdd09f6bba88931c",
+      "bytes": 8011098
+    },
+    "p11_2019.csv": {
+      "data_rows": 204527,
+      "sha256": "be1112837dd3bd55a490c3a430f9fac4552cc1f50ce9613452b9ece0fefdff65",
+      "bytes": 8124843
+    },
+    "p11_2020.csv": {
+      "data_rows": 210723,
+      "sha256": "55aa12eacf866f90d1467d3329140a6ea79d36624b0dc9d4bfc216a4e7271cc0",
+      "bytes": 8393720
+    },
+    "p11_2021.csv": {
+      "data_rows": 250590,
+      "sha256": "b3d7bcecf474df24d12ee3d93e263b4aa45a3ace7944d0884262dd90584b8dec",
+      "bytes": 9987141
+    },
+    "p11_2022.csv": {
+      "data_rows": 281091,
+      "sha256": "e488395d2f21d6468565622751f7230715203e06a8256373690f182079f1f0c7",
+      "bytes": 11139867
+    },
+    "p11_2023.csv": {
+      "data_rows": 257210,
+      "sha256": "5013639cbadb9de1a6083288bad5fd93b5ca70eb7253e6d9b8f8125889dc4b8b",
+      "bytes": 10155500
+    }
+  }
+}
